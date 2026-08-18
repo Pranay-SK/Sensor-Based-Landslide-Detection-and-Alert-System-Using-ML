@@ -49,7 +49,7 @@
 
 
 - <strong>SHAP Analysis</strong> & <strong>Confusion Matrix</strong><br/>
-   <p align="center"><img src="images/matrix plot.jpg" alt="SHAP Summary Plot and Confusion Matrix" width="800" class="center" style="margin-bottom: 10px;"/></p>
+   <p align="center"><img src="images/matrix%20plot.jpg" alt="SHAP Summary Plot and Confusion Matrix" width="800" class="center" style="margin-bottom: 10px;"/></p>
 - <strong>ROC Curve</strong> & <strong>Precision-Recall Curve</strong><br/>
    <p align="center"><img src="images/curve.jpg" alt="ROC and PR Curve" width="800" class="center" style="margin-bottom: 10px;"/></p>
 - <strong>Evaluation Metrics</strong>
@@ -247,7 +247,4 @@ These files help define how the project is built and what dependencies are used.
 
 ---
 
-## 📬 Contact
-
-For any queries, reach out at [anugrahpremachandran235@gmail.com].
 # Sensor-Based-Landslide-Detection-and-Alert-System-Using-ML
